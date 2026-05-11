@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983798374536",
+    "project_id": "internshala-project-3529",
+    "storage_bucket": "internshala-project-3529.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983798374536:android:e3e7815204b6441734bf3d",
+        "android_client_info": {
+          "package_name": "com.internshala.assignment.task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvcmnlnS1c87Nm5I789_PNw2uNecQ4mZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

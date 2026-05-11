@@ -1,0 +1,51 @@
+name: task_manager
+description: A Firebase-backed Flutter task manager assignment app.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cloud_firestore: ^6.3.0
+  cupertino_icons: ^1.0.9
+  firebase_auth: ^6.4.0
+  firebase_core: ^4.7.0
+  http: ^1.6.0
+  intl: ^0.20.2
+  dio: ^5.8.0+1
+  top_snackbar_flutter: ^3.1.0
+
+# Icons
+  iconsax: ^0.0.8
+ 
+
+  # Fonts
+  google_fonts: ^8.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/app_logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo/google.png
+    - assets/logo/facebook.png
+    - assets/logo/apple.png
+    - assets/logo/app_logo.png
+    
